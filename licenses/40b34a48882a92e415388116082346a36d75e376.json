@@ -2,9 +2,12 @@
  "payload": {
   "version": 1,
   "product": "nv.namviet.visualizer",
-  "type": "revoke",
   "machine": "CF9A-9A71-C139-5683-687F-56C0-C635-8B1A",
-  "issued": 1796024883
+  "customer": "Huỳnh Minh Quân",
+  "plan": "6m",
+  "issued": 1796180081,
+  "expires": 1811904881,
+  "id": "2ab96d4f-b727-4524-a0c9-80d3cd85ab26"
  },
- "signature": "BJgWMrUVZM2sPIOE/ngugga+a/C00l6/TCJ6obNS3gHbtKM+0WeQyUnJA9JXC90BKnFGHEvTRY4F2v4Q4QXmAg=="
+ "signature": "Fw7MR7PeUlGW7G602BzVwN3R6E0/6cMtqfoKyUDMgu5dG9qA6dtlnX+/KY9Ii3AzhUXBO9E19qtQkLrYFZM5Bw=="
 }

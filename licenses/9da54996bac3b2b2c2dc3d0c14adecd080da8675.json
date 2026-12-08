@@ -1,0 +1,13 @@
+{
+ "payload": {
+  "version": 1,
+  "product": "nv.namviet.visualizer",
+  "machine": "090D-F03B-2063-EE46-87CD-9C81-6CC7-9B9E",
+  "customer": "Thuyên",
+  "plan": "forever",
+  "issued": 1796695459,
+  "expires": null,
+  "id": "f9f887af-ed2b-43e8-97cf-9a86ff4629c7"
+ },
+ "signature": "ZMldj2cg0NAzWfd2BGZ2o5jPsUZcbv/n+6L2uUgKYyH2sF6N7GoNm+ggdB0DiBePD/9Q41Cnb8k49Dqcu4KyBw=="
+}

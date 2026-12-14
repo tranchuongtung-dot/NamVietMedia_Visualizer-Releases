@@ -1,0 +1,13 @@
+{
+ "payload": {
+  "version": 1,
+  "product": "nv.namviet.visualizer",
+  "machine": "04D2-C5F7-C4A9-79EA-C0C4-348E-059A-5232",
+  "customer": "Trần Lê Quỳnh Chi",
+  "plan": "forever",
+  "issued": 1797246896,
+  "expires": null,
+  "id": "a0869e61-878f-44f4-be8f-75c16ca96c12"
+ },
+ "signature": "I3EG0XV4uqmiZSc40/YLNTkrbNFvtCCU6C2B57eZcpj3OSYHz6dVrTyHW32RiU8mZPVFE0oIJxoBBsKVkzA8Bw=="
+}
